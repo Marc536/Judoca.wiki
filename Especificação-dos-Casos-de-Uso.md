@@ -122,7 +122,7 @@
 |Risco|Baixo|
 |Pre-condições / Suposições|<p>1. Já existem entidades cadastradas no sistema;</p><p>2. O secretário já sabe qual entidade vai buscar e algumas dados sobre ela;</p><p>3. O secretário está com o sistema iniciado na tela principal.</p>|
 |Trigger|O Secretário necessita dos dados de um entidade; Atualização de entidade;|
-|Fluxo de Eventos|<p>1. O Secretário seleciona a opção “Pesquisar Entidades” no sistema;</p><p>2. O Sistema exibe a tela de busca de entidades;</p><p>3. O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade;</p><p>4. O Secretário seleciona a opção “Buscar”;</p><p>5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidadees que o Secretário estava procurando.</p>|
+|Fluxo de Eventos|<p>1. O Secretário seleciona a opção “Pesquisar Entidades” no sistema;</p><p>2. O Sistema exibe a tela de busca de entidades;</p><p>3. O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade;</p><p>4. O Secretário seleciona a opção “Buscar”;</p><p>5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidades que o Secretário estava procurando.</p>|
 |Fluxo Alternativo|<p>4.a O Sistema não encontrou nenhuma Entidade com os dados informados</p><p>4.a.1 O Sistema informa que nenhuma Entidade foi encontrada com os dados fornecidos;</p><p>4.a.2 Retorna para o passo 2.</p>|
 |Pós-condições||
 |Requisitos não-funcionais relacionados|<p>E1-1. Performance</p><p></p>|
