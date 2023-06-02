@@ -305,6 +305,7 @@
 3. Verificar se foi retornado um relatório de entidades.
 
 **Resultados:** O teste foi concluído e não obteve êxito, pois o sistema não retornou nenhum relatório.
+![](blob:https://web.whatsapp.com/1f89c288-adda-407a-881b-80f6ea4ff17d)
 
 
 
