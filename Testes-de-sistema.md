@@ -300,7 +300,7 @@
 
 ### IMAGENS DOS TESTES
 
-![](https://media.discordapp.net/attachments/960968046934118450/1114030200825585704/WhatsApp_Image_2023-06-01_at_23.46.17.jpeg?width=564&height=422)
+![Buscar Aluno - Cenário 02](https://media.discordapp.net/attachments/960968046934118450/1114030200825585704/WhatsApp_Image_2023-06-01_at_23.46.17.jpeg?width=564&height=422)
 ![](https://media.discordapp.net/attachments/960968046934118450/1114030204625616906/WhatsApp_Image_2023-06-01_at_23.45.58.jpeg?width=563&height=422)
 ![](https://media.discordapp.net/attachments/960968046934118450/1114030204956971028/WhatsApp_Image_2023-06-01_at_23.45.06.jpeg?width=564&height=422)
 ![](https://media.discordapp.net/attachments/960968046934118450/1114030205263151226/WhatsApp_Image_2023-06-01_at_23.43.59.jpeg?width=564&height=422)
