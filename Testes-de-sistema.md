@@ -17,6 +17,7 @@
 11. Verificar se foi retornada a mensagem de confirmação de cadastro do aluno e se o seu número de filiado foi fornecido.
 
 **Resultados:** O teste foi concluído e obteve êxito.
+![](https://media.discordapp.net/attachments/960968046934118450/1114030207175757937/WhatsApp_Image_2023-06-01_at_23.27.39.jpeg?width=566&height=422)
 
 ### Cenário 02
 **Objetivo:** Assegurar que o sistema esteja retornando um erro quando há campos vazios.
@@ -42,6 +43,8 @@
 7. Verificar se foi retornada uma mensagem informando que os dados foram atualizados.
 
 **Resultados:** O teste foi concluído e obteve êxito.
+![](https://media.discordapp.net/attachments/960968046934118450/1114030206596943972/WhatsApp_Image_2023-06-01_at_23.31.35.jpeg?width=562&height=422)
+
 
 ### Cenário 02
 **Objetivo:** Assegurar que o sistema não esteja atualizando o registro do aluno caso dados inválidos sejam inseridos.
@@ -67,6 +70,7 @@
 3. Verificar se foi retornada uma lista informando todos os alunos.
 
 **Resultados:** O teste foi concluído e obteve êxito.
+![](https://media.discordapp.net/attachments/960968046934118450/1114030206328512682/WhatsApp_Image_2023-06-01_at_23.32.41.jpeg?width=562&height=422)
 
 ### Cenário 02
 **Objetivo:** Assegurar que o sistema esteja retornando os alunos cadastrados utilizando o filtro de nome.
@@ -85,6 +89,7 @@
 3. Verificar se foi retornada uma lista com um único aluno de registro FPIJ 1.
 
 **Resultados:** O teste foi concluído e obteve êxito.
+![](https://media.discordapp.net/attachments/960968046934118450/1114030200825585704/WhatsApp_Image_2023-06-01_at_23.46.17.jpeg?width=564&height=422)
 
 ### Cenário 04
 **Objetivo:** Assegurar que o sistema esteja retornando uma lista de alunos vazia quando não há cadastros feitos.
@@ -115,6 +120,7 @@
 12. Verificar se foi retornada a mensagem de confirmação de cadastro do professor e se o seu número de filiado foi fornecido.
 
 **Resultados:** O teste foi concluído e obteve êxito.
+![](https://media.discordapp.net/attachments/960968046934118450/1114030205527400478/WhatsApp_Image_2023-06-01_at_23.42.16.jpeg?width=562&height=422)
 
 ### Cenário 02
 **Objetivo:** Assegurar que o sistema esteja retornando um erro quando há campos vazios.
@@ -172,6 +178,7 @@
 3. Verificar se foi retornada uma lista informando todos os professores.
 
 **Resultados:** O teste foi concluído e obteve êxito.
+![](https://media.discordapp.net/attachments/960968046934118450/1114030204625616906/WhatsApp_Image_2023-06-01_at_23.45.58.jpeg?width=563&height=422)
 
 ### Cenário 02
 **Objetivo:** Assegurar que o sistema esteja retornando os professores cadastrados utilizando o filtro de nome.
@@ -181,6 +188,7 @@
 3. Verificar se foi retornada uma lista com professores de nome "Professor Girafales".
 
 **Resultados:** O teste foi concluído e obteve êxito.
+![](https://media.discordapp.net/attachments/960968046934118450/1114030204956971028/WhatsApp_Image_2023-06-01_at_23.45.06.jpeg?width=564&height=422)
 
 ### Cenário 03
 **Objetivo:** Assegurar que o sistema esteja retornando os professores cadastrados utilizando o filtro de Registro FPIJ.
@@ -190,6 +198,7 @@
 3. Verificar se foi retornada uma lista com um único professor de registro FPIJ 8.
 
 **Resultados:** O teste foi concluído e não obteve êxito.
+![](https://media.discordapp.net/attachments/960968046934118450/1114030205263151226/WhatsApp_Image_2023-06-01_at_23.43.59.jpeg?width=564&height=422)
 
 ### Cenário 04
 **Objetivo:** Assegurar que o sistema esteja retornando uma lista de professores vazia quando não há cadastros feitos.
@@ -298,15 +307,5 @@
 **Resultados:** O teste foi concluído e não obteve êxito, pois o sistema não retornou nenhum relatório.
 
 
-### IMAGENS DOS TESTES
 
-![Buscar Aluno - Cenário 02](https://media.discordapp.net/attachments/960968046934118450/1114030200825585704/WhatsApp_Image_2023-06-01_at_23.46.17.jpeg?width=564&height=422)
-![](https://media.discordapp.net/attachments/960968046934118450/1114030204625616906/WhatsApp_Image_2023-06-01_at_23.45.58.jpeg?width=563&height=422)
-![](https://media.discordapp.net/attachments/960968046934118450/1114030204956971028/WhatsApp_Image_2023-06-01_at_23.45.06.jpeg?width=564&height=422)
-![](https://media.discordapp.net/attachments/960968046934118450/1114030205263151226/WhatsApp_Image_2023-06-01_at_23.43.59.jpeg?width=564&height=422)
-![](https://media.discordapp.net/attachments/960968046934118450/1114030205527400478/WhatsApp_Image_2023-06-01_at_23.42.16.jpeg?width=562&height=422)
-![](https://media.discordapp.net/attachments/960968046934118450/1114030205992960050/WhatsApp_Image_2023-06-01_at_23.33.40.jpeg?width=564&height=422)
-![](https://media.discordapp.net/attachments/960968046934118450/1114030206328512682/WhatsApp_Image_2023-06-01_at_23.32.41.jpeg?width=562&height=422)
-![](https://media.discordapp.net/attachments/960968046934118450/1114030206596943972/WhatsApp_Image_2023-06-01_at_23.31.35.jpeg?width=562&height=422)
-![](https://media.discordapp.net/attachments/960968046934118450/1114030206852800512/WhatsApp_Image_2023-06-01_at_23.31.06.jpeg?width=565&height=422)
-![](https://media.discordapp.net/attachments/960968046934118450/1114030207175757937/WhatsApp_Image_2023-06-01_at_23.27.39.jpeg?width=566&height=422)
+
