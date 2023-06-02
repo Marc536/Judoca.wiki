@@ -80,6 +80,7 @@
 3. Verificar se foi retornada uma lista com alunos de nome "Lucas".
 
 **Resultados:** O teste foi concluído e obteve êxito.
+![](https://media.discordapp.net/attachments/960968046934118450/1114030206328512682/WhatsApp_Image_2023-06-01_at_23.32.41.jpeg?width=562&height=422)
 
 ### Cenário 03
 **Objetivo:** Assegurar que o sistema esteja retornando os alunos cadastrados utilizando o filtro de Registro FPIJ.
@@ -90,15 +91,6 @@
 
 **Resultados:** O teste foi concluído e obteve êxito.
 ![](https://media.discordapp.net/attachments/960968046934118450/1114030200825585704/WhatsApp_Image_2023-06-01_at_23.46.17.jpeg?width=564&height=422)
-
-### Cenário 04
-**Objetivo:** Assegurar que o sistema esteja retornando uma lista de alunos vazia quando não há cadastros feitos.
-
-1. Preencher o campo "Registro FPIJ" com o valor 10000.
-2. Selecionar a opção "Buscar".
-3. Verificar se foi retornada uma lista vazia.
-
-**Resultados:** O teste foi concluído e obteve êxito.
 
 ## Caso de Uso: E5 - Adicionar Professor
 - Roteiro de Testes
@@ -122,24 +114,6 @@
 **Resultados:** O teste foi concluído e obteve êxito.
 ![](https://media.discordapp.net/attachments/960968046934118450/1114030205527400478/WhatsApp_Image_2023-06-01_at_23.42.16.jpeg?width=562&height=422)
 
-### Cenário 02
-**Objetivo:** Assegurar que o sistema esteja retornando um erro quando há campos vazios.
-
-1. Confirmar que o professor não é aluno.
-2. Não preencher nenhum campo.
-3. Selecionar a opção "Confirmar cadastro".
-4. Verificar se foi retornada uma mensagem informando que é necessário corrigir os dados.
-
-**Resultados:** O teste foi concluído e não obteve êxito. O sistema não informou que os dados eram inválidos.
-
-### Cenário 03
-**Objetivo:** Assegurar que o sistema não esteja cadastrando o professor que já foi aluno.
-
-1. Confirmar que o professor é aluno.
-2. Verificar se foi retornada a lista de cadastro de professores e seus números de filiado foram fornecidos.
-
-**Resultados:** O teste foi concluído e obteve êxito.
-
 ## Caso de Uso: E6 - Atualizar Professor
 - Roteiro de Testes
 
@@ -156,17 +130,7 @@
 
 **Resultados:** O teste foi concluído e não obteve êxito.
 
-### Cenário 02
-**Objetivo:** Assegurar que o sistema não esteja atualizando o registro do professor caso dados inválidos sejam inseridos.
-
-1. Selecionar um professor da lista.
-2. Alterar todos os campos para vazio.
-3. Selecionar a opção "Atualizar".
-4. Realizar a busca pelo professor e confirmar se a atualização aparece no sistema.
-5. Verificar se foi retornada uma mensagem informando que os dados inseridos eram inválidos e a atualização não foi feita.
-
-**Resultados:** O teste foi concluído e não obteve êxito.
-
+![](https://media.discordapp.net/attachments/960968046934118450/1114030205527400478/WhatsApp_Image_2023-06-01_at_23.42.16.jpeg?width=562&height=422)
 ## Caso de Uso: E8 - Buscar Professor
 - Roteiro de Testes
 
@@ -226,7 +190,8 @@
 12. Selecionar a opção "Confirmar cadastro".
 13. Verificar se foi retornada a mensagem de confirmação de cadastro da entidade.
 
-**Resultados:** O teste foi concluído e obteve êxito.
+**Resultados:** O teste foi concluído e não obteve êxito.
+![](https://media.discordapp.net/attachments/960968046934118450/1114278128580309096/bf9ac325-1f8f-40c9-9f61-cb1becad093a.png?width=564&height=422)
 
 ### Cenário 02
 **Objetivo:** Assegurar que o sistema retorne um erro quando há campos vazios.
@@ -235,49 +200,8 @@
 2. Selecionar a opção "Confirmar cadastro".
 3. Verificar se foi retornada uma mensagem informando que os dados precisam ser corrigidos.
 
-**Resultados:** O teste foi concluído e não obteve êxito, o sistema não informou que os dados eram inválidos.
-
-### Cenário 01
-**Objetivo:** Assegurar que o sistema atualize o registro da entidade corretamente.
-
-1. Preencher o campo "Nome" com "Calebe school".
-2. Selecionar a opção de "Buscar".
-3. Selecionar a entidade retornada.
-4. Alterar o campo "Entidade" para "Calebe escolinha".
-5. Selecionar a opção de "Atualizar".
-6. Realizar a busca pela entidade e confirmar se o novo nome aparece no sistema.
-7. Verificar se foi retornada uma mensagem informando que os dados foram atualizados.
-
-**Resultados:** O teste foi concluído e não obteve êxito.
-
-### Cenário 02
-**Objetivo:** Assegurar que o sistema não atualize o registro da entidade caso dados inválidos sejam inseridos.
-
-1. Selecionar uma entidade da lista.
-2. Alterar todos os campos para vazio.
-3. Selecionar a opção de "Atualizar".
-4. Realizar a busca pela entidade e confirmar se a atualização aparece no sistema.
-5. Verificar se foi retornada uma mensagem informando que os dados inseridos eram inválidos e a atualização não foi feita.
-
-**Resultados:** O teste foi concluído e não obteve êxito.
-
-### Cenário 01
-**Objetivo:** Assegurar que o sistema retorne as entidades cadastradas.
-
-1. Realizar inserções de algumas entidades no sistema.
-2. Selecionar a opção de "Buscar" sem quaisquer filtros.
-3. Verificar se foi retornada uma lista informando todas as entidades.
-
 **Resultados:** O teste foi concluído e obteve êxito.
-
-### Cenário 02
-**Objetivo:** Assegurar que o sistema retorne as entidades cadastradas utilizando o filtro de nome.
-
-1. Preencher o campo "Nome" com o valor "Lucas Lopes".
-2. Selecionar a opção de "Buscar".
-3. Verificar se foi retornada uma lista com entidades de nome "Lucas Lopes".
-
-**Resultados:** O teste foi concluído e obteve êxito.
+![](https://media.discordapp.net/attachments/960968046934118450/1114278128907460608/1f9f2001-5cee-4d37-90fb-97b08f5d9f43.png?width=562&height=422)
 
 ### Cenário 01
 **Objetivo:** Assegurar que o sistema emita o relatório de alunos.
@@ -287,6 +211,7 @@
 3. Verificar se foi retornado um relatório de alunos.
 
 **Resultados:** O teste foi concluído e não obteve êxito, pois o sistema não retornou nenhum relatório.
+![](https://media.discordapp.net/attachments/960968046934118450/1114278127447834704/486fee62-5d0b-470a-894d-523635a6a443.png?width=563&height=422)
 
 ### Cenário 02
 **Objetivo:** Assegurar que o sistema emita o relatório de professores.
@@ -296,6 +221,7 @@
 3. Verificar se foi retornado um relatório de professores.
 
 **Resultados:** O teste foi concluído e não obteve êxito, pois o sistema não retornou nenhum relatório.
+https://media.discordapp.net/attachments/960968046934118450/1114278127074553946/aecac739-301f-4f2c-ba6d-49578b1915dc.png?width=564&height=422
 
 ### Cenário 03
 **Objetivo:** Assegurar que o sistema emita o relatório de entidades.
@@ -305,7 +231,7 @@
 3. Verificar se foi retornado um relatório de entidades.
 
 **Resultados:** O teste foi concluído e não obteve êxito, pois o sistema não retornou nenhum relatório.
-![](blob:https://web.whatsapp.com/1f89c288-adda-407a-881b-80f6ea4ff17d)
+![](https://media.discordapp.net/attachments/960968046934118450/1114278126734803114/0a49e192-8186-4f45-80c5-e4829a570279.png?width=565&height=422)
 
 
 
