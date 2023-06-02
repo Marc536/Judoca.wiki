@@ -297,14 +297,6 @@
 
 **Resultados:** O teste foi concluído e não obteve êxito, pois o sistema não retornou nenhum relatório.
 
-### Cenário 01
-**Objetivo:** Assegurar que o sistema emita o relatório de aniversariantes.
-
-1. Realizar inserções de alguns alunos no sistema.
-2. Selecionar a opção de "Emitir Relatórios de Aniversariantes do Mês".
-3. Verificar se foi retornado um relatório de aniversariantes.
-
-**Resultados:** O teste foi concluído e não obteve êxito, pois o sistema não retornou nenhum relatório.
 
 ### IMAGENS DOS TESTES
 
