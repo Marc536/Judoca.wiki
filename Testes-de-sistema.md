@@ -5,7 +5,7 @@
 **Objetivo:** Assegurar que o sistema esteja cadastrando o aluno.
 
 1. Preencher o campo "Registro CBJ": 1123
-2. Preencher o campo "Nome": Antonio
+2. Preencher o campo "Nome": Lucas Lopes
 3. Preencher o campo "CPF": 111.110.500-71
 4. Preencher o campo "RG": 11.057.010-1
 5. Preencher o campo "Órgão Emissor": SSP
@@ -36,7 +36,7 @@
 1. Preencher o campo "Registro FPIJ": 1
 2. Selecionar a opção "Buscar".
 3. Selecionar o aluno retornado.
-4. Alterar o campo "Nome" para "Antonio Jr II".
+4. Alterar o campo "Nome" para "Lucas Lopes".
 5. Selecionar a opção "Atualizar".
 6. Realizar a busca pelo aluno e confirmar se o novo nome aparece no sistema.
 7. Verificar se foi retornada uma mensagem informando que os dados foram atualizados.
@@ -71,9 +71,9 @@
 ### Cenário 02
 **Objetivo:** Assegurar que o sistema esteja retornando os alunos cadastrados utilizando o filtro de nome.
 
-1. Preencher o campo "Nome" com o valor "Antonio".
+1. Preencher o campo "Nome" com o valor "Lucas".
 2. Selecionar a opção "Buscar".
-3. Verificar se foi retornada uma lista com alunos de nome "Antonio".
+3. Verificar se foi retornada uma lista com alunos de nome "Lucas".
 
 **Resultados:** O teste foi concluído e obteve êxito.
 
@@ -103,7 +103,7 @@
 
 1. Confirmar que o professor não é aluno.
 2. Preencher o campo "Registro CBJ": 1111.
-3. Preencher o campo "Nome": Antonio Sensei.
+3. Preencher o campo "Nome": Professor Girafales.
 4. Preencher o campo "CPF": 111.110.500-71.
 5. Preencher o campo "RG": 11.057.010-1.
 6. Preencher o campo "Órgão Emissor": SSP.
@@ -143,7 +143,7 @@
 1. Preencher o campo "Registro FPIJ" com o valor 8.
 2. Selecionar a opção "Buscar".
 3. Selecionar o professor retornado.
-4. Alterar o campo "Nome" para "Antonio Jr II".
+4. Alterar o campo "Nome" para "Professor Girafales".
 5. Selecionar a opção "Atualizar".
 6. Realizar a busca pelo professor e confirmar se o novo nome aparece no sistema.
 7. Verificar se foi retornada uma mensagem informando que os dados foram atualizados.
@@ -176,9 +176,9 @@
 ### Cenário 02
 **Objetivo:** Assegurar que o sistema esteja retornando os professores cadastrados utilizando o filtro de nome.
 
-1. Preencher o campo "Nome" com o valor "Antonio Sensei".
+1. Preencher o campo "Nome" com o valor "Professor Girafales".
 2. Selecionar a opção "Buscar".
-3. Verificar se foi retornada uma lista com professores de nome "Antonio Sensei".
+3. Verificar se foi retornada uma lista com professores de nome "Professor Girafales".
 
 **Resultados:** O teste foi concluído e obteve êxito.
 
@@ -264,18 +264,9 @@
 ### Cenário 02
 **Objetivo:** Assegurar que o sistema retorne as entidades cadastradas utilizando o filtro de nome.
 
-1. Preencher o campo "Nome" com o valor "Antonio Aulas".
+1. Preencher o campo "Nome" com o valor "Lucas Lopes".
 2. Selecionar a opção de "Buscar".
-3. Verificar se foi retornada uma lista com entidades de nome "Antonio Aulas".
-
-**Resultados:** O teste foi concluído e obteve êxito.
-
-### Cenário 03
-**Objetivo:** Assegurar que o sistema retorne uma lista vazia de entidades quando não há cadastros feitos.
-
-1. Preencher o campo "Nome" com o valor "Jao lindo 00".
-2. Selecionar a opção de "Buscar".
-3. Verificar se foi retornada uma lista vazia.
+3. Verificar se foi retornada uma lista com entidades de nome "Lucas Lopes".
 
 **Resultados:** O teste foi concluído e obteve êxito.
 
@@ -314,3 +305,16 @@
 3. Verificar se foi retornado um relatório de aniversariantes.
 
 **Resultados:** O teste foi concluído e não obteve êxito, pois o sistema não retornou nenhum relatório.
+
+### IMAGENS DOS TESTES
+
+![](https://media.discordapp.net/attachments/960968046934118450/1114030200825585704/WhatsApp_Image_2023-06-01_at_23.46.17.jpeg?width=564&height=422)
+![](https://media.discordapp.net/attachments/960968046934118450/1114030204625616906/WhatsApp_Image_2023-06-01_at_23.45.58.jpeg?width=563&height=422)
+![](https://media.discordapp.net/attachments/960968046934118450/1114030204956971028/WhatsApp_Image_2023-06-01_at_23.45.06.jpeg?width=564&height=422)
+![](https://media.discordapp.net/attachments/960968046934118450/1114030205263151226/WhatsApp_Image_2023-06-01_at_23.43.59.jpeg?width=564&height=422)
+![](https://media.discordapp.net/attachments/960968046934118450/1114030205527400478/WhatsApp_Image_2023-06-01_at_23.42.16.jpeg?width=562&height=422)
+![](https://media.discordapp.net/attachments/960968046934118450/1114030205992960050/WhatsApp_Image_2023-06-01_at_23.33.40.jpeg?width=564&height=422)
+![](https://media.discordapp.net/attachments/960968046934118450/1114030206328512682/WhatsApp_Image_2023-06-01_at_23.32.41.jpeg?width=562&height=422)
+![](https://media.discordapp.net/attachments/960968046934118450/1114030206596943972/WhatsApp_Image_2023-06-01_at_23.31.35.jpeg?width=562&height=422)
+![](https://media.discordapp.net/attachments/960968046934118450/1114030206852800512/WhatsApp_Image_2023-06-01_at_23.31.06.jpeg?width=565&height=422)
+![](https://media.discordapp.net/attachments/960968046934118450/1114030207175757937/WhatsApp_Image_2023-06-01_at_23.27.39.jpeg?width=566&height=422)
