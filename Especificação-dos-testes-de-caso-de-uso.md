@@ -30,7 +30,7 @@
       Valores
       | Nome       | CBJ  | CPF               | E-mail              | Data-nascimento | RG               | Orgão | Fone 1          | Fone 2        |
       |------------|------|-------------------|---------------------|-----------------|------------------|-------|-----------------|---------------|
-      | Antonio    | 111  | 111.111.111-11    | toni@hotmail.com    | 01/01/91        | 22.111.111-6     | SSP   | (11)4002-8922   | 94002-4002    |
+      | Lucas      | 111  | 131.121.111-12    | lucas@hotmail.com   | 11/08/99        | 22.119.111-6     | SSP   | (11)4002-6672   | 94002-8922    |
 
 ##### 2.1.3.2. Cenário 02
 - Garantir que o aluno não esteja cadastrado.
@@ -58,7 +58,7 @@ Valores
 Valores
 | Nome   | CBJ  | CPF           | E-mail          | Data-nascimento | RG           | Orgão | Fone 1        | Fone 2      |
 |--------|------|---------------|-----------------|-----------------|--------------|-------|---------------|-------------|
-| NULO   | NULO | NULO          | toni@hotmail.com | 01/01/91        | 22.111.111-6 | SSP   | (11)4002-8922 | 94002-4002  |
+| NULO   | NULO | NULO          | Lucas@hotmail.com| 11/08/99       | 22.111.111-6 | SSP   | (11)4002-6672 | 94002-8922  |
 
 ##### 2.2. E2 - Atualizar Aluno
 
@@ -210,7 +210,7 @@ Executar o teste com dados do professor válidos:
 Valores:
 Nome   | CBJ | CPF             | E-mail             | Data-nascimento | RG            | Orgão | Fone 1        | Fone 2      
 -------|-----|-----------------|--------------------|-----------------|---------------|-------|---------------|-------------
-Antonio| 111 | 111.111.111-11 | toni@hotmail.com   | 01/01/91        | 22.111.111-6 | SSP   | (11)4002-8922 | 94002-4002
+Lucas  | 111 | 131.121.112-12 | Lucas@hotmail.com   | 11/08/99        | 22.111.111-6 | SSP   | (11)4002-6672  | 94002-8922
 
 ### 2.4.3.2. Cenário 02
 Garantir que o professor não esteja cadastrado.
@@ -238,7 +238,7 @@ Executar o teste com dados obrigatórios do professor incompletos:
 Valores:
 Nome | CBJ | CPF | E-mail             | Data-nascimento | RG            | Orgão | Fone 1        | Fone 2      
 -----|-----|-----|--------------------|-----------------|---------------|-------|---------------|-------------
-NULO | NULO| NULO| toni@hotmail.com   | 01/01/91        | 22.111.111-6 | SSP   | (11)4002-8922 | 94002-4002
+NULO | NULO| NULO| Lucas@hotmail.com  | 11/11/99        | 22.111.111-6 | SSP   | (11)4002-6672  | 94002-8922
 
 ## 2.5. E6 - Atualizar Professor
 
@@ -395,11 +395,11 @@ b) Executar o teste com dados obrigatórios do professor incompletos e N° de re
    - Clicar no botão de "Confirmar cadastro"
 4. Verificar se foi confirmado o cadastro da Entidade.
    - Valores:
-     - Nome: Calebe School
+     - Nome: Teste Teste
      - CNPJ: 11.111.111/0001
      - Fone 1: (11)4002-8922
      - Fone 2: (22)4002-8922
-     - Endereço: Rua Calebe o Dono, 910, Centro, SP
+     - Endereço: Rua Teste, 910, Centro, SP
 
 #### 2.7.3.2. Cenário 02
 
@@ -411,7 +411,7 @@ b) Executar o teste com dados obrigatórios do professor incompletos e N° de re
    - Clicar no botão de "Confirmar cadastro"
 4. Verificar se foi retornado um erro solicitando dados válidos.
    - Valores:
-     - Nome: Calebe Escolas
+     - Nome:Teste Teste
      - CNPJ: NULO
      - Fone 1: NULO
      - Fone 2: NULO
